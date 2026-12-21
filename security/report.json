@@ -1,0 +1,1202 @@
+[
+  {
+    "section": "XSS",
+    "name": "storage payload 1: no script execution",
+    "ok": true,
+    "detail": "Cube Timer - offline 3x3 timer & virtual cube"
+  },
+  {
+    "section": "XSS",
+    "name": "storage payload 1: session name kept as plain text",
+    "ok": true,
+    "detail": "<img src=x onerror=\"document.title='XSS'\">"
+  },
+  {
+    "section": "XSS",
+    "name": "storage payload 2: no script execution",
+    "ok": true,
+    "detail": "Cube Timer - offline 3x3 timer & virtual cube"
+  },
+  {
+    "section": "XSS",
+    "name": "storage payload 2: session name kept as plain text",
+    "ok": true,
+    "detail": "\"><svg onload=\"document.title='XSS'\">"
+  },
+  {
+    "section": "XSS",
+    "name": "storage payload 3: no script execution",
+    "ok": true,
+    "detail": "Cube Timer - offline 3x3 timer & virtual cube"
+  },
+  {
+    "section": "XSS",
+    "name": "storage payload 3: session name kept as plain text",
+    "ok": true,
+    "detail": "<script>document.title=\"XSS\"</script>"
+  },
+  {
+    "section": "XSS",
+    "name": "storage payload 4: no script execution",
+    "ok": true,
+    "detail": "Cube Timer - offline 3x3 timer & virtual cube"
+  },
+  {
+    "section": "XSS",
+    "name": "storage payload 4: session name kept as plain text",
+    "ok": true,
+    "detail": "<iframe srcdoc=\"<script>parent.document.title='XSS'</script>\">"
+  },
+  {
+    "section": "XSS",
+    "name": "storage payload 5: no script execution",
+    "ok": true,
+    "detail": "Cube Timer - offline 3x3 timer & virtual cube"
+  },
+  {
+    "section": "XSS",
+    "name": "storage payload 5: session name kept as plain text",
+    "ok": true,
+    "detail": "<details open ontoggle=\"document.title='XSS'\">"
+  },
+  {
+    "section": "XSS",
+    "name": "search payload 1: no script execution",
+    "ok": true,
+    "detail": "Cube Timer - offline 3x3 timer & virtual cube"
+  },
+  {
+    "section": "XSS",
+    "name": "search payload 1: rendered as text",
+    "ok": true,
+    "detail": "<img src=x onerror=\"document.title='XSS'\">"
+  },
+  {
+    "section": "XSS",
+    "name": "search payload 2: no script execution",
+    "ok": true,
+    "detail": "Cube Timer - offline 3x3 timer & virtual cube"
+  },
+  {
+    "section": "XSS",
+    "name": "search payload 2: rendered as text",
+    "ok": true,
+    "detail": "\"><svg onload=\"document.title='XSS'\">"
+  },
+  {
+    "section": "XSS",
+    "name": "search payload 3: no script execution",
+    "ok": true,
+    "detail": "Cube Timer - offline 3x3 timer & virtual cube"
+  },
+  {
+    "section": "XSS",
+    "name": "search payload 3: rendered as text",
+    "ok": true,
+    "detail": "<script>document.title=\"XSS\"</script>"
+  },
+  {
+    "section": "XSS",
+    "name": "search payload 4: no script execution",
+    "ok": true,
+    "detail": "Cube Timer - offline 3x3 timer & virtual cube"
+  },
+  {
+    "section": "XSS",
+    "name": "search payload 4: rendered as text",
+    "ok": true,
+    "detail": "<iframe srcdoc=\"<script>parent.document.title='XSS'</script>\">"
+  },
+  {
+    "section": "XSS",
+    "name": "search payload 5: no script execution",
+    "ok": true,
+    "detail": "Cube Timer - offline 3x3 timer & virtual cube"
+  },
+  {
+    "section": "XSS",
+    "name": "search payload 5: rendered as text",
+    "ok": true,
+    "detail": "<details open ontoggle=\"document.title='XSS'\">"
+  },
+  {
+    "section": "Code audit",
+    "name": "no eval()",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Code audit",
+    "name": "no new Function()",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Code audit",
+    "name": "no document.write",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Code audit",
+    "name": "no innerHTML assignment",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Code audit",
+    "name": "no insertAdjacentHTML",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Code audit",
+    "name": "no outerHTML",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Code audit",
+    "name": "no srcdoc",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Code audit",
+    "name": "no inline event handlers",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Code audit",
+    "name": "no javascript: URLs",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Code audit",
+    "name": "all script srcs local",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Code audit",
+    "name": "all link hrefs local or data:",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Code audit",
+    "name": "no postMessage",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Code audit",
+    "name": "no window.open",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Code audit",
+    "name": "no cookie writes",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Code audit",
+    "name": "no localStorage.clear",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Code audit",
+    "name": "all JSON.parse in try/catch",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Code audit",
+    "name": "no string setTimeout",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Code audit",
+    "name": "no network APIs",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Code audit",
+    "name": "no atob/base64 decoding",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Code audit",
+    "name": "no remote URLs in JS",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Storage",
+    "name": "solves \"{}\"",
+    "ok": true,
+    "detail": "count=0"
+  },
+  {
+    "section": "Storage",
+    "name": "solves \"\\\"abc\\\"\"",
+    "ok": true,
+    "detail": "count=0"
+  },
+  {
+    "section": "Storage",
+    "name": "solves \"[null]\"",
+    "ok": true,
+    "detail": "count=0"
+  },
+  {
+    "section": "Storage",
+    "name": "solves \"[{\\\"a\\\":1}]\"",
+    "ok": true,
+    "detail": "count=0"
+  },
+  {
+    "section": "Storage",
+    "name": "solves \"not json\"",
+    "ok": true,
+    "detail": "count=0"
+  },
+  {
+    "section": "Storage",
+    "name": "solves \"[]\"",
+    "ok": true,
+    "detail": "count=0"
+  },
+  {
+    "section": "Storage",
+    "name": "solves \"[0]\"",
+    "ok": true,
+    "detail": "count=0"
+  },
+  {
+    "section": "Storage",
+    "name": "solves \"[-5]\"",
+    "ok": true,
+    "detail": "count=0"
+  },
+  {
+    "section": "Storage",
+    "name": "solves \"[1e400, \\\"x\\\", 12.3, -5]\"",
+    "ok": true,
+    "detail": "count=1"
+  },
+  {
+    "section": "Storage",
+    "name": "solves \"[1e308, 1e308]\"",
+    "ok": true,
+    "detail": "count=2"
+  },
+  {
+    "section": "Storage",
+    "name": "settings \"not json\"",
+    "ok": true,
+    "detail": "holdDelay=300 session=\"Session 1\""
+  },
+  {
+    "section": "Storage",
+    "name": "settings \"null\"",
+    "ok": true,
+    "detail": "holdDelay=300 session=\"Session 1\""
+  },
+  {
+    "section": "Storage",
+    "name": "settings \"[]\"",
+    "ok": true,
+    "detail": "holdDelay=300 session=\"Session 1\""
+  },
+  {
+    "section": "Storage",
+    "name": "settings \"{\\\"holdDelay\\\":\\\"abc\\\"}\"",
+    "ok": true,
+    "detail": "holdDelay=300 session=\"Session 1\""
+  },
+  {
+    "section": "Storage",
+    "name": "settings \"{\\\"sessionName\\\":123}\"",
+    "ok": true,
+    "detail": "holdDelay=300 session=\"123\""
+  },
+  {
+    "section": "Storage",
+    "name": "settings \"{\\\"holdDelay\\\":999999}\"",
+    "ok": true,
+    "detail": "holdDelay=10000 session=\"Session 1\""
+  },
+  {
+    "section": "Storage",
+    "name": "features {\"palette\":\"nope\"}",
+    "ok": true,
+    "detail": "palette=classic rank=0 / 200 XP"
+  },
+  {
+    "section": "Storage",
+    "name": "features {\"bonusXp\":\"abc\"}",
+    "ok": true,
+    "detail": "palette=classic rank=0 / 200 XP"
+  },
+  {
+    "section": "Storage",
+    "name": "features {\"bonusXp\":1e400}",
+    "ok": true,
+    "detail": "palette=classic rank=Infinity XP"
+  },
+  {
+    "section": "Storage",
+    "name": "features {\"palette\":42}",
+    "ok": true,
+    "detail": "palette=classic rank=0 / 200 XP"
+  },
+  {
+    "section": "Input",
+    "name": "scramble token \"\"",
+    "ok": true,
+    "detail": "valid cube"
+  },
+  {
+    "section": "Input",
+    "name": "scramble token \"   \"",
+    "ok": true,
+    "detail": "valid cube"
+  },
+  {
+    "section": "Input",
+    "name": "scramble token \"R3\"",
+    "ok": true,
+    "detail": "valid cube"
+  },
+  {
+    "section": "Input",
+    "name": "scramble token \"U'2\"",
+    "ok": true,
+    "detail": "valid cube"
+  },
+  {
+    "section": "Input",
+    "name": "scramble token \"X\"",
+    "ok": true,
+    "detail": "valid cube"
+  },
+  {
+    "section": "Input",
+    "name": "scramble token \"r\"",
+    "ok": true,
+    "detail": "valid cube"
+  },
+  {
+    "section": "Input",
+    "name": "scramble token \"M2\"",
+    "ok": true,
+    "detail": "valid cube"
+  },
+  {
+    "section": "Input",
+    "name": "scramble token \"R2'\"",
+    "ok": true,
+    "detail": "valid cube"
+  },
+  {
+    "section": "Input",
+    "name": "scramble token \"😀\"",
+    "ok": true,
+    "detail": "valid cube"
+  },
+  {
+    "section": "Input",
+    "name": "scramble token \"../../etc/passwd\"",
+    "ok": true,
+    "detail": "valid cube"
+  },
+  {
+    "section": "Input",
+    "name": "scramble token \"undefined\"",
+    "ok": true,
+    "detail": "valid cube"
+  },
+  {
+    "section": "Input",
+    "name": "scramble token \"R U R U\"",
+    "ok": true,
+    "detail": "valid cube"
+  },
+  {
+    "section": "Input",
+    "name": "100k-char session name",
+    "ok": true,
+    "detail": "length=100000"
+  },
+  {
+    "section": "Input",
+    "name": "100k-move scramble does not hang",
+    "ok": true,
+    "detail": "57ms"
+  },
+  {
+    "section": "Input",
+    "name": "bogus holdDelay value",
+    "ok": true,
+    "detail": "ok"
+  },
+  {
+    "section": "Input",
+    "name": "race mode 1v1",
+    "ok": true,
+    "detail": "2"
+  },
+  {
+    "section": "Input",
+    "name": "race mode 2v2",
+    "ok": true,
+    "detail": "4"
+  },
+  {
+    "section": "Input",
+    "name": "race mode multi",
+    "ok": true,
+    "detail": "4"
+  },
+  {
+    "section": "Input",
+    "name": "bogus race mode/difficulty does not break",
+    "ok": true,
+    "detail": "4"
+  },
+  {
+    "section": "Input",
+    "name": "bogus palette value",
+    "ok": true,
+    "detail": "{\"before\":\"classic\",\"after\":\"classic\"}"
+  },
+  {
+    "section": "Event spoofing",
+    "name": "keydown space (key only)",
+    "ok": true,
+    "detail": "idle moves=0 drag=false"
+  },
+  {
+    "section": "Event spoofing",
+    "name": "keydown space (code only)",
+    "ok": true,
+    "detail": "idle moves=0 drag=false"
+  },
+  {
+    "section": "Event spoofing",
+    "name": "keydown space (keyCode)",
+    "ok": true,
+    "detail": "idle moves=0 drag=false"
+  },
+  {
+    "section": "Event spoofing",
+    "name": "keydown space repeat",
+    "ok": true,
+    "detail": "idle moves=0 drag=false"
+  },
+  {
+    "section": "Event spoofing",
+    "name": "keyup space",
+    "ok": true,
+    "detail": "idle moves=0 drag=false"
+  },
+  {
+    "section": "Event spoofing",
+    "name": "keydown U",
+    "ok": true,
+    "detail": "idle moves=0 drag=false"
+  },
+  {
+    "section": "Event spoofing",
+    "name": "keydown R",
+    "ok": true,
+    "detail": "idle moves=0 drag=false"
+  },
+  {
+    "section": "Event spoofing",
+    "name": "keydown F + shift",
+    "ok": true,
+    "detail": "idle moves=0 drag=false"
+  },
+  {
+    "section": "Event spoofing",
+    "name": "keydown Backspace",
+    "ok": true,
+    "detail": "idle moves=0 drag=false"
+  },
+  {
+    "section": "Event spoofing",
+    "name": "pointerdown timer (mouse)",
+    "ok": true,
+    "detail": "idle moves=0 drag=false"
+  },
+  {
+    "section": "Event spoofing",
+    "name": "pointerdown timer (touch)",
+    "ok": true,
+    "detail": "idle moves=0 drag=false"
+  },
+  {
+    "section": "Event spoofing",
+    "name": "pointerup timer",
+    "ok": true,
+    "detail": "idle moves=0 drag=false"
+  },
+  {
+    "section": "Event spoofing",
+    "name": "pointerdown canvas",
+    "ok": true,
+    "detail": "idle moves=0 drag=false"
+  },
+  {
+    "section": "Event spoofing",
+    "name": "pointermove canvas",
+    "ok": true,
+    "detail": "idle moves=0 drag=false"
+  },
+  {
+    "section": "Event spoofing",
+    "name": "pointerup canvas",
+    "ok": true,
+    "detail": "idle moves=0 drag=false"
+  },
+  {
+    "section": "Event spoofing",
+    "name": "wheel canvas",
+    "ok": true,
+    "detail": "idle moves=0 drag=false"
+  },
+  {
+    "section": "Event spoofing",
+    "name": "keydown space on document",
+    "ok": true,
+    "detail": "idle moves=0 drag=false"
+  },
+  {
+    "section": "Event spoofing",
+    "name": "keydown space (key + code)",
+    "ok": true,
+    "detail": "idle moves=0 drag=false"
+  },
+  {
+    "section": "Event spoofing",
+    "name": "pointerdown canvas (pen)",
+    "ok": true,
+    "detail": "idle moves=0 drag=false"
+  },
+  {
+    "section": "Event spoofing",
+    "name": "two keydown space",
+    "ok": true,
+    "detail": "idle moves=0 drag=false"
+  },
+  {
+    "section": "Offline integrity",
+    "name": "body background is the app theme",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Offline integrity",
+    "name": "all resources local",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Offline integrity",
+    "name": "at least 5 scripts and a stylesheet",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Offline integrity",
+    "name": "no cookies",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Offline integrity",
+    "name": "no iframe/object/embed",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Offline integrity",
+    "name": "no forms",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Offline integrity",
+    "name": "no fetch() in source",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Offline integrity",
+    "name": "no XMLHttpRequest in source",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Offline integrity",
+    "name": "no WebSocket in source",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Offline integrity",
+    "name": "no sendBeacon in source",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Offline integrity",
+    "name": "no http(s) URLs in JS",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Offline integrity",
+    "name": "all script tags local",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Offline integrity",
+    "name": "all stylesheet links local",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Offline integrity",
+    "name": "external anchors only in about dialog",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Offline integrity",
+    "name": "localStorage round-trip works",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Offline integrity",
+    "name": "sessionStorage unused",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Offline integrity",
+    "name": "indexedDB empty",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Offline integrity",
+    "name": "cache storage empty",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Offline integrity",
+    "name": "no <base> tag",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Offline integrity",
+    "name": "no service worker controlling the page",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Prototype pollution",
+    "name": "payload {\"__proto__\":{\"polluted\":true}}: no pollution",
+    "ok": true,
+    "detail": "false"
+  },
+  {
+    "section": "Prototype pollution",
+    "name": "payload {\"__proto__\":{\"polluted\":true}}: app still initialises",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Prototype pollution",
+    "name": "payload {\"constructor\":{\"prototype\":{\"poll: no pollution",
+    "ok": true,
+    "detail": "false"
+  },
+  {
+    "section": "Prototype pollution",
+    "name": "payload {\"constructor\":{\"prototype\":{\"poll: app still initialises",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Prototype pollution",
+    "name": "payload {\"__proto__\":{\"polluted\":{\"x\":1}}}: no pollution",
+    "ok": true,
+    "detail": "false"
+  },
+  {
+    "section": "Prototype pollution",
+    "name": "payload {\"__proto__\":{\"polluted\":{\"x\":1}}}: app still initialises",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Prototype pollution",
+    "name": "payload [{\"__proto__\":{\"polluted\":true}}]: no pollution",
+    "ok": true,
+    "detail": "false"
+  },
+  {
+    "section": "Prototype pollution",
+    "name": "payload [{\"__proto__\":{\"polluted\":true}}]: app still initialises",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Prototype pollution",
+    "name": "payload {\"a\":{\"__proto__\":{\"polluted\":true: no pollution",
+    "ok": true,
+    "detail": "false"
+  },
+  {
+    "section": "Prototype pollution",
+    "name": "payload {\"a\":{\"__proto__\":{\"polluted\":true: app still initialises",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Prototype pollution",
+    "name": "payload {\"__proto__\":null}: no pollution",
+    "ok": true,
+    "detail": "false"
+  },
+  {
+    "section": "Prototype pollution",
+    "name": "payload {\"__proto__\":null}: app still initialises",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Prototype pollution",
+    "name": "payload {\"prototype\":{\"polluted\":true}}: no pollution",
+    "ok": true,
+    "detail": "false"
+  },
+  {
+    "section": "Prototype pollution",
+    "name": "payload {\"prototype\":{\"polluted\":true}}: app still initialises",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Prototype pollution",
+    "name": "payload {\"toString\":\"polluted\"}: no pollution",
+    "ok": true,
+    "detail": "false"
+  },
+  {
+    "section": "Prototype pollution",
+    "name": "payload {\"toString\":\"polluted\"}: app still initialises",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Prototype pollution",
+    "name": "no Object.assign in source",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Prototype pollution",
+    "name": "no deep jQuery extend",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Prototype pollution",
+    "name": "no __proto__ handling in source",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Prototype pollution",
+    "name": "no recursive merge helper",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Robustness",
+    "name": "turn queue is capped after 200 rapid turns",
+    "ok": true,
+    "detail": "queue=64"
+  },
+  {
+    "section": "Robustness",
+    "name": "cancel clears the queue",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Robustness",
+    "name": "renderer still usable after spam",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Robustness",
+    "name": "500 timer press/release cycles",
+    "ok": true,
+    "detail": "ok"
+  },
+  {
+    "section": "Robustness",
+    "name": "timer state valid afterwards",
+    "ok": true,
+    "detail": "idle"
+  },
+  {
+    "section": "Robustness",
+    "name": "100k-move scramble under 3s",
+    "ok": true,
+    "detail": "65ms"
+  },
+  {
+    "section": "Robustness",
+    "name": "cube valid after 100k moves",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Robustness",
+    "name": "10k solves reload under 8s",
+    "ok": true,
+    "detail": "907ms"
+  },
+  {
+    "section": "Robustness",
+    "name": "solves capped at 5000",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Robustness",
+    "name": "history rows capped at 100",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Robustness",
+    "name": "rank rendered with 5000 solves",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Robustness",
+    "name": "ao5 rendered with 5000 solves",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Robustness",
+    "name": "1MB session name does not crash",
+    "ok": true,
+    "detail": "length=1000000"
+  },
+  {
+    "section": "Robustness",
+    "name": "2MB invalid settings JSON does not crash",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Robustness",
+    "name": "50 rapid race creations",
+    "ok": true,
+    "detail": "lanes=2"
+  },
+  {
+    "section": "Robustness",
+    "name": "particle count capped",
+    "ok": true,
+    "detail": "particles=400"
+  },
+  {
+    "section": "Robustness",
+    "name": "particles drain over time",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Robustness",
+    "name": "20 scramble/apply cycles",
+    "ok": true,
+    "detail": "ok"
+  },
+  {
+    "section": "Robustness",
+    "name": "50 rapid palette changes",
+    "ok": true,
+    "detail": "ok"
+  },
+  {
+    "section": "Robustness",
+    "name": "no uncaught console errors during the run",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Headers",
+    "name": "cstimer-offline.pages.dev: status 200",
+    "ok": true,
+    "detail": "200"
+  },
+  {
+    "section": "Headers",
+    "name": "cstimer-offline.pages.dev: content-type html",
+    "ok": true,
+    "detail": "text/html; charset=utf-8"
+  },
+  {
+    "section": "Headers",
+    "name": "cstimer-offline.pages.dev: CSP present",
+    "ok": false,
+    "detail": ""
+  },
+  {
+    "section": "Headers",
+    "name": "cstimer-offline.pages.dev: frame protection",
+    "ok": false,
+    "detail": "null"
+  },
+  {
+    "section": "Headers",
+    "name": "cstimer-offline.pages.dev: nosniff",
+    "ok": true,
+    "detail": "nosniff"
+  },
+  {
+    "section": "Headers",
+    "name": "cstimer-offline.pages.dev: referrer-policy",
+    "ok": true,
+    "detail": "strict-origin-when-cross-origin"
+  },
+  {
+    "section": "Headers",
+    "name": "cstimer-offline.pages.dev: HSTS",
+    "ok": false,
+    "detail": "null"
+  },
+  {
+    "section": "Headers",
+    "name": "cstimer-offline.pages.dev: permissions-policy",
+    "ok": false,
+    "detail": "null"
+  },
+  {
+    "section": "Headers",
+    "name": "cstimer-offline.pages.dev: no wildcard CORS",
+    "ok": false,
+    "detail": "*"
+  },
+  {
+    "section": "Headers",
+    "name": "cstimer-offline.pages.dev: http redirects to https",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Headers",
+    "name": "kyhaotool.github.io/cstimer-offline: status 200",
+    "ok": true,
+    "detail": "200"
+  },
+  {
+    "section": "Headers",
+    "name": "kyhaotool.github.io/cstimer-offline: content-type html",
+    "ok": true,
+    "detail": "text/html; charset=utf-8"
+  },
+  {
+    "section": "Headers",
+    "name": "kyhaotool.github.io/cstimer-offline: CSP present",
+    "ok": false,
+    "detail": ""
+  },
+  {
+    "section": "Headers",
+    "name": "kyhaotool.github.io/cstimer-offline: frame protection",
+    "ok": false,
+    "detail": "null"
+  },
+  {
+    "section": "Headers",
+    "name": "kyhaotool.github.io/cstimer-offline: nosniff",
+    "ok": false,
+    "detail": "null"
+  },
+  {
+    "section": "Headers",
+    "name": "kyhaotool.github.io/cstimer-offline: referrer-policy",
+    "ok": false,
+    "detail": "null"
+  },
+  {
+    "section": "Headers",
+    "name": "kyhaotool.github.io/cstimer-offline: HSTS",
+    "ok": true,
+    "detail": "max-age=31556952"
+  },
+  {
+    "section": "Headers",
+    "name": "kyhaotool.github.io/cstimer-offline: permissions-policy",
+    "ok": false,
+    "detail": "null"
+  },
+  {
+    "section": "Headers",
+    "name": "kyhaotool.github.io/cstimer-offline: no wildcard CORS",
+    "ok": false,
+    "detail": "*"
+  },
+  {
+    "section": "Headers",
+    "name": "kyhaotool.github.io/cstimer-offline: http redirects to https",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Privacy",
+    "name": "no cookies",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Privacy",
+    "name": "localStorage keys are namespaced",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Privacy",
+    "name": "sessionStorage empty",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Privacy",
+    "name": "no password inputs",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Privacy",
+    "name": "no credit-card autocomplete",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Privacy",
+    "name": "no geolocation use",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Privacy",
+    "name": "no camera/mic use",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Privacy",
+    "name": "no notifications",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Privacy",
+    "name": "no clipboard reads",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Privacy",
+    "name": "no user-agent fingerprinting",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Privacy",
+    "name": "no canvas export in app code",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Privacy",
+    "name": "no crypto.subtle",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Privacy",
+    "name": "no third-party images in HTML",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Privacy",
+    "name": "no remote CSS resources",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Privacy",
+    "name": "export contains only session/date/solves",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Privacy",
+    "name": "export revokes its blob URL",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Privacy",
+    "name": "export uses JSON.stringify",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "section": "Privacy",
+    "name": "solves present before clear",
+    "ok": true,
+    "detail": "2"
+  },
+  {
+    "section": "Privacy",
+    "name": "clear button empties storage",
+    "ok": true,
+    "detail": "{\"count\":\"0\",\"stored\":\"[]\"}"
+  },
+  {
+    "section": "Privacy",
+    "name": "no third-party scripts in HTML",
+    "ok": true,
+    "detail": ""
+  }
+]

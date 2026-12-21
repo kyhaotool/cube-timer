@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cube Timer - offline 3x3 timer &amp; virtual cube</title>
+  <meta name="description" content="Offline csTimer-style 3x3 speedcubing timer, scrambler and interactive virtual cube." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23eeffcc'/%3E%3Crect x='10' y='10' width='44' height='44' fill='%23ffdddd' stroke='%23000' stroke-width='4'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="side">
+      <nav class="leftbar" aria-label="Menu">
+        <button id="btn-scramble" class="iconbtn" type="button" title="New scramble" aria-label="New scramble">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h3.2c1.4 0 2.7.7 3.5 1.9l4.6 6.2c.8 1.2 2.1 1.9 3.5 1.9H21"/><path d="M3 17h3.2c1.4 0 2.7-.7 3.5-1.9l4.6-6.2C15.1 7.7 16.4 7 17.8 7H21"/><path d="M18 4l3 3-3 3"/><path d="M18 14l3 3-3 3"/></svg>
+        </button>
+        <button id="btn-cube-toggle" class="iconbtn" type="button" title="Show / hide virtual cube" aria-label="Show or hide virtual cube">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l8 4.5v9l-8 4.5-8-4.5v-9z"/><path d="M4 7l8 4.5L20 7"/><path d="M12 11.5V21"/></svg>
+        </button>
+        <button id="btn-times-toggle" class="iconbtn" type="button" title="Show / hide times" aria-label="Show or hide times">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="7" r="1.2"/><circle cx="5" cy="12" r="1.2"/><circle cx="5" cy="17" r="1.2"/><path d="M9 7h10M9 12h10M9 17h10"/></svg>
+        </button>
+
+        <button id="btn-about" class="logo" type="button" title="About Cube Timer">CubeTimer</button>
+
+        <button id="btn-undo" class="iconbtn" type="button" title="Undo last cube move" aria-label="Undo last cube move" disabled>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 7L4 12l5 5"/><path d="M4 12h9.5a5.5 5.5 0 015.5 5.5V19"/></svg>
+        </button>
+        <button id="btn-settings" class="iconbtn" type="button" title="Options" aria-label="Options">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.2"/><circle cx="15" cy="17" r="2.2"/></svg>
+        </button>
+        <button id="btn-export" class="iconbtn" type="button" title="Export times" aria-label="Export times">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v10"/><path d="M8 9l4 4 4-4"/><path d="M5 17v3h14v-3"/></svg>
+        </button>
+      </nav>
+
+      <div class="session-box window">
+        <div class="session-head">
+          <input id="session-name" class="session-name" value="Session 1" spellcheck="false" aria-label="Session name" />
+          <button id="btn-clear-session" class="mini-btn" type="button" title="Clear all times">X</button>
+        </div>
+        <table class="session-table">
+          <thead>
+            <tr><th></th><th>current</th><th>best</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>time</td><td id="sess-current">-</td><td id="sess-best">-</td></tr>
+          </tbody>
+        </table>
+        <div class="session-foot">solve: <span id="sess-count">0/0</span><br />mean: <span id="sess-mean">-</span></div>
+        <div class="rank-box">
+          <div class="rank-head"><span id="rank-name">Rookie</span><span id="rank-xp">0 XP</span></div>
+          <div class="rank-bar"><div id="rank-fill" class="rank-fill"></div></div>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <section class="scramble-window window" aria-label="Scramble">
+        <div class="scramble-title">
+          <select id="scramble-type" class="scramble-type" aria-label="Scramble type">
+            <option>3×3×3</option>
+          </select>
+          <button id="btn-copy" class="link-btn" type="button">copy</button>
+          <button id="btn-apply" class="link-btn" type="button">apply</button>
+          <button id="btn-algos" class="link-btn" type="button">algorithms</button>
+          <span id="scramble-len" class="scramble-len">20 moves</span>
+        </div>
+        <div id="scramble" class="scramble-text">…</div>
+      </section>
+
+      <div class="mid-row">
+        <section class="timer-area" aria-label="Timer">
+          <div id="timer-display" class="timer-display" data-state="idle" role="button" tabindex="0" aria-label="Timer. Hold to start, press to stop."></div>
+          <div class="avgstr">
+            <span id="avg-ao5">ao5: -</span>
+            <span id="avg-ao12">ao12: -</span>
+          </div>
+          <div class="timer-meta">
+            <span id="stat-best" class="meta-item">best: -</span>
+            <span class="meta-item"><span id="stat-count">0</span> solves</span>
+            <span class="meta-item hint">hold <kbd>Space</kbd> · release to start</span>
+          </div>
+
+          <div class="race-panel">
+            <div class="race-controls">
+              <select id="race-mode" class="mini-select" aria-label="Race mode">
+                <option value="1v1">1v1</option>
+                <option value="2v2">2v2</option>
+                <option value="multi">Multi (4)</option>
+              </select>
+              <select id="race-difficulty" class="mini-select" aria-label="Bot difficulty">
+                <option value="easy">Easy bots</option>
+                <option value="normal" selected>Normal bots</option>
+                <option value="hard">Hard bots</option>
+                <option value="insane">Insane bots</option>
+              </select>
+              <button id="btn-race" class="btn" type="button">New race</button>
+            </div>
+            <div id="race-lanes" class="race-lanes"></div>
+            <div id="race-result" class="race-result">Choose a mode and press "New race".</div>
+          </div>
+        </section>
+
+        <section id="cube-window" class="cube-window window" aria-label="Virtual cube">
+          <div class="window-title">
+            <span>Virtual cube <span class="dim">3×3×3</span></span>
+            <span id="cube-status" class="cube-status ok">Solved</span>
+          </div>
+
+          <div class="cube-stage">
+            <canvas id="cube-canvas" aria-label="Interactive 3D cube"></canvas>
+            <div class="cube-hint">drag sticker · orbit background · wheel zoom</div>
+          </div>
+
+          <div class="cube-toolbar">
+            <button id="btn-reset-cube" class="btn" type="button">Reset cube</button>
+            <button id="btn-view-reset" class="btn" type="button">Reset view</button>
+            <select id="cube-palette" class="mini-select" aria-label="Cube skin" title="Cube skin"></select>
+            <label class="check" title="Start the timer on the first cube move after a scramble and stop it when the cube is solved">
+              <input id="auto-timer" type="checkbox" checked />
+              Auto timer
+            </label>
+          </div>
+
+          <div class="cube-moves">
+            <span class="moves-label">Moves</span>
+            <span id="move-count" class="moves-count">0</span>
+            <div id="move-history" class="move-history" aria-live="polite"></div>
+          </div>
+
+          <p class="cube-keys">
+            Keyboard: <kbd>U</kbd> <kbd>D</kbd> <kbd>L</kbd> <kbd>R</kbd> <kbd>F</kbd> <kbd>B</kbd> <kbd>M</kbd> <kbd>E</kbd> <kbd>S</kbd> · <kbd>Shift</kbd> = counter-clockwise · <kbd>Backspace</kbd> undo
+          </p>
+        </section>
+      </div>
+
+      <section id="times-window" class="times-window window" aria-label="Times">
+        <div class="window-title">
+          <span>Times</span>
+          <span id="times-summary" class="times-summary">0 solves</span>
+          <button id="btn-clear-history" class="link-btn" type="button">clear</button>
+        </div>
+        <ol id="history-list" class="history-list"></ol>
+      </section>
+    </main>
+  </div>
+
+  <div id="modal-settings" class="modal" hidden>
+    <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="settings-title">
+      <div id="settings-title" class="dialog-title">Options</div>
+      <div class="dialog-body">
+        <label class="check block">
+          <input id="auto-timer-2" type="checkbox" />
+          Auto timer (start on first cube move, stop when solved)
+        </label>
+        <label class="field">
+          <span>Hold time before start</span>
+          <select id="opt-hold-delay">
+            <option value="300">0.3 s</option>
+            <option value="550">0.55 s</option>
+            <option value="1000">1 s</option>
+          </select>
+        </label>
+        <p class="small-note">Times and options are stored in this browser (localStorage). The app works fully offline.</p>
+      </div>
+      <div class="dialog-actions">
+        <button class="btn" type="button" data-close>Close</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-algos" class="modal" hidden>
+    <div class="dialog wide" role="dialog" aria-modal="true" aria-labelledby="algos-title">
+      <div id="algos-title" class="dialog-title">Algorithm book</div>
+      <div class="dialog-body">
+        <div class="algo-tools">
+          <input id="algo-search" class="algo-search" type="search" placeholder="Search name / algorithm / note…" />
+          <select id="algo-category" class="mini-select" aria-label="Category"><option value="">All</option></select>
+        </div>
+        <div id="algo-list" class="algo-list"></div>
+      </div>
+      <div class="dialog-actions"><button class="btn" type="button" data-close>Close</button></div>
+    </div>
+  </div>
+
+  <div id="modal-about" class="modal" hidden>
+    <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="about-title">
+      <div id="about-title" class="dialog-title">Cube Timer</div>
+      <div class="dialog-body">
+        <p><strong>Offline 3×3 timer &amp; virtual cube</strong>, inspired by <a href="https://cstimer.net/" target="_blank" rel="noreferrer">csTimer</a>.</p>
+        <p>Timer, 20-move scrambles, best/ao5/ao12, and an interactive 3D cube you can turn by dragging stickers or using the keyboard.</p>
+        <p class="small-note">Version 1.0 · runs entirely in your browser, no network required.</p>
+      </div>
+      <div class="dialog-actions">
+        <button class="btn" type="button" data-close>Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/cube.js"></script>
+  <script src="js/renderer.js"></script>
+  <script src="js/timer.js"></script>
+  <script src="js/lcd.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/algorithms.js"></script>
+  <script src="js/features.js"></script>
+</body>
+</html>
