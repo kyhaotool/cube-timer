@@ -1,6 +1,6 @@
 # Security test report
 
-Generated: 2026-12-21T16:17:58.117Z
+Generated: 2026-12-21T17:01:52.263Z
 
 App under test: `file:///home/kyhao/cstimer-offline/index.html` (headless Chromium via CDP)
 
@@ -106,7 +106,7 @@ App under test: `file:///home/kyhao/cstimer-offline/index.html` (headless Chromi
 - PASS [Input] scramble token "undefined" - valid cube
 - PASS [Input] scramble token "R U R U" - valid cube
 - PASS [Input] 100k-char session name - length=100000
-- PASS [Input] 100k-move scramble does not hang - 57ms
+- PASS [Input] 100k-move scramble does not hang - 58ms
 - PASS [Input] bogus holdDelay value - ok
 - PASS [Input] race mode 1v1 - 2
 - PASS [Input] race mode 2v2 - 4
@@ -178,9 +178,9 @@ App under test: `file:///home/kyhao/cstimer-offline/index.html` (headless Chromi
 - PASS [Robustness] renderer still usable after spam
 - PASS [Robustness] 500 timer press/release cycles - ok
 - PASS [Robustness] timer state valid afterwards - idle
-- PASS [Robustness] 100k-move scramble under 3s - 65ms
+- PASS [Robustness] 100k-move scramble under 3s - 63ms
 - PASS [Robustness] cube valid after 100k moves
-- PASS [Robustness] 10k solves reload under 8s - 907ms
+- PASS [Robustness] 10k solves reload under 8s - 908ms
 - PASS [Robustness] solves capped at 5000
 - PASS [Robustness] history rows capped at 100
 - PASS [Robustness] rank rendered with 5000 solves

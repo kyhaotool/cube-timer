@@ -441,7 +441,7 @@
     "section": "Input",
     "name": "100k-move scramble does not hang",
     "ok": true,
-    "detail": "57ms"
+    "detail": "58ms"
   },
   {
     "section": "Input",
@@ -873,7 +873,7 @@
     "section": "Robustness",
     "name": "100k-move scramble under 3s",
     "ok": true,
-    "detail": "65ms"
+    "detail": "63ms"
   },
   {
     "section": "Robustness",
@@ -885,7 +885,7 @@
     "section": "Robustness",
     "name": "10k solves reload under 8s",
     "ok": true,
-    "detail": "907ms"
+    "detail": "908ms"
   },
   {
     "section": "Robustness",
