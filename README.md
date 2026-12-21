@@ -2,6 +2,8 @@
 
 Offline speedcubing timer with an interactive 3D 3x3 virtual cube, styled after [csTimer](https://cstimer.net/). No dependencies, no network.
 
+**Online:** <https://kyhaotool.github.io/cube-timer/>
+
 ## Run
 
 Open `index.html` directly, or:
