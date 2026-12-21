@@ -4,6 +4,8 @@ Offline speedcubing timer with an interactive 3D 3x3 virtual cube, styled after 
 
 **Online:** <https://kyhaotool.github.io/cube-timer/>
 
+![Cube Timer screenshot](docs/screenshot.png)
+
 ## Run
 
 Open `index.html` directly, or:
