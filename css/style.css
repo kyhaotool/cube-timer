@@ -961,3 +961,13 @@ kbd {
 .viewbar .mini-select {
   margin-left: auto;
 }
+
+a.viewtab {
+  display: inline-block;
+  text-decoration: none;
+  color: #000;
+}
+
+a.viewtab:hover {
+  background: #fff;
+}

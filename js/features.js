@@ -464,6 +464,14 @@
     });
     bar.appendChild(book);
 
+    var mirror = document.createElement('a');
+    mirror.className = 'viewtab';
+    mirror.href = 'https://cstimer-offline.pages.dev/';
+    mirror.target = '_blank';
+    mirror.rel = 'noreferrer';
+    mirror.textContent = 'csTimer 1:1';
+    bar.appendChild(mirror);
+
     var skin = document.createElement('select');
     skin.className = 'mini-select';
     skin.setAttribute('aria-label', 'Skin');
