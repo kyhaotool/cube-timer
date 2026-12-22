@@ -19,6 +19,7 @@ State of the project at the end of this work session.
 2. **Multiple sessions** (create / switch / rename / delete, each with its own solve list).
 3. **Real online multiplayer** (the current races are offline bots). Needs a backend, e.g. Cloudflare Workers + Durable Objects or a WebSocket server, plus matchmaking.
 4. **CSP for the deployment**: `_headers` currently sets XFO / nosniff / referrer / permissions / HSTS. A CSP needs testing because csTimer relies on inline scripts.
+6. **Fork csTimer itself** (user request): rebuild the GPLv3 source internally with rank, solo/multiplayer, skins and effects merged into the original UI. Big project: start from https://github.com/cs0x7f/cstimer (or the uncompressed /src/ build), keep the original 1:1 mirror untouched, and only ship a fork if it is fully tested.
 5. **Deploy the clone's latest build to Cloudflare Pages** (currently only GitHub Pages; the Cloudflare deployment hosts the 1:1 csTimer mirror). Requires a fresh Cloudflare OAuth login or an API token.
 
 ## Notes
